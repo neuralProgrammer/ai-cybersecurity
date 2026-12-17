@@ -5,8 +5,8 @@ Going to deal the following problems:
 
 ## Experiments
 
-| # | Experiment / Question | Core Concept | Status |
-|:---:|---|---|:---:|
+| # | Experiment / Question | Core Concept |
+|:---:|---|---|
 | 01 | How many guesses does it take to crack a password? | Probability and Entropy | 
 | 02 | Why is `12345678` a terrible password despite having 8 characters? | Probability Distributions |
 | 03 | Can two different inputs produce the same hash? | Hash Collisions | 
